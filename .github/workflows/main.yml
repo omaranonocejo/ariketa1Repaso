@@ -1,0 +1,19 @@
+name: ariketa1Repaso
+on: push
+
+jobs:
+  informazioa:
+    runs-on: ubuntu-latest
+    steps:
+      - name: "Biltegiaren izena"
+        run: echo "${{ github.repository }}"
+
+      - name: "Push egin duen erabiltzailea"
+        run: echo "${{ github.actor }}"
+
+      - name: "Push egin den adarra"
+        run: echo "${{ github.ref_name }}"
+     
+      
+    
+    
